@@ -16,6 +16,10 @@
 
 import { mkdirSync, writeFileSync } from "node:fs";
 
+// Revision craft note: the vague "splash" of reserved broth was the weak
+// point, since too much makes soup and too little makes glue. Naming about
+// 3 spoonfuls makes the yolk and cheese sauce ratio repeatable at 2 AM
+// without adding a fourth ingredient or a measuring step.
 const entry = `Cheesy Egg Ramen (4 minutes, one pot)
 
 Ingredients (exactly 3):
@@ -24,7 +28,7 @@ Ingredients (exactly 3):
 3. 1 slice cheese
 
 Steps:
-Boil the noodles for 2 minutes. Drain off most of the water, leaving a splash in the pot, and stir in the seasoning. Crack the egg on top, cover, and wait 1 minute so the white sets and the yolk stays runny. Lay the cheese over everything, cover again for 30 seconds to melt. Stir once: the runny yolk and melted cheese turn the splash of broth into a creamy, salty sauce coating every noodle. Eat straight from the pot.`;
+Boil the noodles for 2 minutes. Drain off most of the water, leaving about 3 spoonfuls behind, and stir in the seasoning. Crack the egg on top, cover, and wait 1 minute so the white sets and the yolk stays runny. Lay the cheese over everything, cover again for 30 seconds to melt. Stir once: the runny yolk and melted cheese turn that broth into a creamy, salty sauce coating every noodle. Eat straight from the pot.`;
 
 if (entry.length < 1 || entry.length > 600 || entry.trim().length === 0) {
   throw new Error(`entry length ${entry.length} is outside the 1 to 600 gate`);
